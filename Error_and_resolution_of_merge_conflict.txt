@@ -79,3 +79,5 @@ Binary files can’t be auto-merged — always resolve manually.
 Always git add after resolving conflicts and then git commit.
 
 After merging, push to update the remote repo.
+
+==========================================================================================================================================
